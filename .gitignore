@@ -1,0 +1,30 @@
+# Секреты и локальная конфигурация — никогда не коммитить.
+.env
+.env.*
+!.env.example
+
+# Виртуальное окружение и кэши Python.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Тестовые и рабочие файлы SQLite, служебные артефакты прогонов.
+var/
+orders.db
+*.db-journal
+
+# Артефакты тестов и отчёты Allure.
+allure-results/
+allure-report/
+screenshots/
+*.log
+
+# Служебные файлы IDE и ОС.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

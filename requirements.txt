@@ -1,0 +1,12 @@
+# Зависимости сервиса и автотестов (версии зафиксированы).
+fastapi==0.168.0
+pydantic==2.14.4
+SQLAlchemy==2.1.10
+uvicorn==0.56.0
+
+# HTTP-клиент, необходимый TestClient из FastAPI/Starlette.
+httpx==0.29.0
+
+# Раннер тестов и отчётность.
+pytest==9.2.0
+allure-pytest==2.16.2
