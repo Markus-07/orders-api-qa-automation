@@ -3,6 +3,11 @@
 .env.*
 !.env.example
 
+# Служебные конфиги агентов — в публичный репозиторий не попадают.
+.opencode/
+AGENTS.md
+opencode.json
+
 # Виртуальное окружение и кэши Python.
 .venv/
 venv/
